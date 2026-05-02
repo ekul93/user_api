@@ -1,0 +1,3 @@
+#!/usr/bin/env ruby
+system("./bin/rails db:prepare") || abort("Failed to prepare database")
+exec "./bin/rails", "server", *ARGV
